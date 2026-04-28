@@ -1,5 +1,8 @@
 # CGAL 6.1.1 mesh-boolean repro
 
+<img width="962" height="563" alt="example_booleans_with_face_source" src="https://github.com/user-attachments/assets/26a8beb9-f307-434b-8d2b-e0391996d517" />
+
+
 Standalone C++ reproducer for a hang/crash in
 `CGAL::Polygon_mesh_processing::corefine_and_compute_difference` with the
 inexact-constructions kernel, after a chain of prior boolean operations.
